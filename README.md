@@ -33,17 +33,19 @@ flowchart LR
 
 **Los patrones que delatan un ataque:** latencia extra hacia el gateway, respuestas DNS que no coinciden con DoH y un certificado distinto al esperado.
 
-## Estado actual
+## Estado al 18 de diciembre de 2026
+
+Este repositorio presenta el proyecto. El código y los informes académicos se mantienen en el entorno local. En el segundo reporte documenté los casos de uso, las clases y las secuencias de la aplicación. La revisión estática del documento y su compilación no sustituyen las pruebas en dispositivos.
 
 | Parte | Estado |
 |---|---|
 | Protocolo, requerimientos y casos de abuso | Hecho (reporte 1) |
-| Simulación del motor de evidencia (E5) | Ejecutada; se sube a `sim/` esta semana |
+| Simulación del motor de evidencia (E5) | Ejecutada localmente; no publicada en este repositorio |
 | Pruebas de concepto en Android (E1–E4) | Código escrito, por compilar y correr |
-| Modelo matemático, UML y diseño de la app | En curso (reporte 2) |
+| Modelo matemático, UML y diseño de la app | Segundo reporte compilado; pendientes los diagramas de componentes y flujo de datos |
 | Validación en laboratorio | Planeada: 3 teléfonos, 30 ensayos por condición, intervalos de Wilson al 95 % |
 
-## Roadmap
+## Cronograma original (fechas previstas, no constancia de entrega)
 
 ```mermaid
 gantt
@@ -51,7 +53,7 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %d %b
     section Repositorio
-    README, licencia y estructura          :done,   2026-11-27, 2026-11-30
+    Presentación del proyecto              :done,   2026-11-27, 2026-11-30
     Simulación del motor + diagrama        :        2026-12-01, 2026-12-03
     PoC-0 en Android (E1–E4)               :        2026-12-01, 2026-12-04
     Modelo, UML y mockups en docs/         :        2026-12-04, 2026-12-11
@@ -65,7 +67,7 @@ gantt
     v1.0 y documento final                 :milestone, 2027-06-20, 0d
 ```
 
-## Estructura
+## Estructura prevista para futuras publicaciones
 
 ```
 README.md   qué es, estado y roadmap
